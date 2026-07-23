@@ -1,3 +1,3 @@
 # Communicative
-# Introduction
-# What is an Array in JavaScript?
+Introduction
+What is an Array in JavaScript?
